@@ -1,0 +1,121 @@
+@font-face{font-family:Belleza;src:url(fonts/belleza.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Albert Sans";src:url(fonts/albert-sans.woff2) format("woff2");font-weight:400 700;font-display:swap}
+:root{color-scheme:light;--ink:#0c3340;--soft:#3f5f69;--pink:#f8b9c4;--butter:#ffdf9c;--mint:#cdeadd;--coral:#f58a70;--line:#0c334029;--r:14px;--side:max(5vw,20px,calc((100vw - 1240px)/2));--show:Belleza,"Gill Sans",Optima,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:88px;-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.55 "Albert Sans",system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:var(--show);font-weight:400;line-height:1.06;margin:0;text-wrap:balance}
+h1{font-size:clamp(42px,5.2vw,76px)}h2{font-size:clamp(36px,3.8vw,54px)}h3{font-size:29px}
+p{margin:0;text-wrap:pretty}a{color:inherit;text-underline-offset:4px}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+[hidden]{display:none!important}
+.band{padding-block:clamp(56px,7vw,100px);padding-inline:max(5vw,20px)}
+.in{max-width:1240px;margin-inline:auto}
+.lead{font-size:19px;color:var(--soft);max-width:60ch;margin-top:16px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:12px 28px;background:var(--ink);color:#fff;border:0;border-radius:99px;font:600 17px/1.2 "Albert Sans",sans-serif;text-align:center;text-decoration:none;cursor:pointer;transition:background .15s}
+.btn:hover{background:#15505f}.btn svg{width:22px;height:22px;flex:none}.btn[aria-disabled=true]{opacity:.5}
+.btn.alt{background:none;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}.btn.alt:hover{background:#0c334014}
+.act{display:flex;flex-wrap:wrap;gap:12px}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:#fff;padding:12px;z-index:30}
+summary{cursor:pointer;list-style:none}summary::-webkit-details-marker{display:none}
+
+.draft{background:var(--ink);color:#fff;font-size:14px;line-height:1.35;text-align:center;padding:8px 20px}
+header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:clamp(14px,2vw,28px);padding:10px var(--side)}
+.mark{font:400 29px/1 var(--show);text-decoration:none;margin-right:auto;padding-block:8px;white-space:nowrap}
+nav{display:flex;gap:clamp(14px,2vw,28px)}nav a{text-decoration:none;font-weight:500;padding:10px 0;white-space:nowrap}nav a:hover{text-decoration:underline}
+header .btn{min-height:44px;padding:8px 20px;font-size:16px}
+.drop{position:relative}.drop summary{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 4px;font-weight:500}.drop svg{width:22px;height:22px}.drop .code{display:none}
+.drop>div{position:absolute;right:0;top:calc(100% + 8px);min-width:190px;background:#fff;border-radius:var(--r);box-shadow:0 10px 34px #0c33402e,0 0 0 1px var(--line);padding:8px;display:grid}
+.drop>div a{padding:11px 14px;border-radius:8px;text-decoration:none;font-weight:500}.drop>div a:hover{background:#0c33400f}.drop>div [aria-current]{background:var(--mint)}
+.menu{display:none}
+
+.hero{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));height:clamp(580px,calc(100svh - 104px),820px);background:var(--pink)}
+.hero .say{align-self:center;padding:40px 4vw 60px var(--side)}
+.hero .say p{font-size:clamp(18px,1.5vw,21px);max-width:38ch;margin:22px 0 32px}
+.hero .pic{overflow:hidden}.hero .pic img{width:100%;height:100%;object-fit:cover;object-position:50% 100%}
+
+.head{display:flex;flex-wrap:wrap;gap:22px 60px;align-items:center;justify-content:space-between}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{min-height:44px;padding:8px 18px;border:0;box-shadow:inset 0 0 0 1px #0c334066;background:none;color:var(--ink);font:500 16px "Albert Sans",sans-serif;border-radius:99px;cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--ink);color:#fff;box-shadow:none}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:44px clamp(20px,2.4vw,32px);margin-top:40px}
+.card{text-decoration:none;display:flex;flex-direction:column}
+.card img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--r)}
+.card>div{padding-top:18px;flex:1;display:flex;flex-direction:column;align-items:flex-start}
+.len{font-size:15px;color:var(--soft);font-weight:500}.card h3{margin-top:4px}.card p{color:var(--soft);margin:8px 0 12px}.card b{margin-top:auto;font-weight:600;text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1.5px}.card:hover h3{text-decoration:underline;text-decoration-thickness:1px}
+.next p,.next .len{color:var(--ink)}
+
+.butter{background:var(--butter)}.mint{background:var(--mint)}
+.days{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px clamp(24px,4vw,56px);list-style:none;padding:0;margin:36px 0 38px}
+.days li{border-top:1.5px solid var(--ink);padding-top:18px}.days span{font-weight:600}.days h3{margin:4px 0 10px}
+
+.plan{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:40px clamp(32px,5vw,72px);margin-top:40px;align-items:start}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 18px;align-items:end}
+fieldset{border:0;padding:0;margin:0;grid-column:1/-1}legend,label.f{font-weight:600;padding:0;display:block;margin-bottom:8px}
+.wide{grid-column:1/-1}
+.picks{display:flex;flex-wrap:wrap;gap:10px}.picks label{position:relative;cursor:pointer}.picks input{position:absolute;inset:0;width:100%;height:100%;opacity:0;margin:0;cursor:pointer}
+.picks span{display:flex;align-items:center;min-height:46px;padding:8px 18px;background:#fff;border-radius:99px;font-weight:500}
+.picks input:checked+span{background:var(--ink);color:#fff}.picks input:focus-visible+span{outline:3px solid var(--ink);outline-offset:3px}
+input.t,textarea,.step{width:100%;min-height:52px;border:1px solid #0c334059;border-radius:12px;background:#fff;color:var(--ink);font:400 17px/1.4 "Albert Sans",sans-serif}
+input.t,textarea{padding:11px 15px;-webkit-appearance:none;appearance:none}textarea{display:block;min-height:90px;resize:vertical}
+.step{display:flex;overflow:hidden}.step button{width:52px;flex:none;border:0;background:none;color:var(--ink);font-size:24px;cursor:pointer}.step button:disabled{opacity:.3;cursor:default}
+.step input{flex:1;width:100%;border:0;background:none;text-align:center;font:600 18px "Albert Sans",sans-serif;color:var(--ink);-moz-appearance:textfield;appearance:textfield}.step input::-webkit-inner-spin-button{display:none}
+.err{color:#9c2410;font-weight:600;grid-column:1/-1}.err:empty{display:none}
+.chat{background:#fff;border-radius:20px;padding:clamp(22px,2.4vw,32px);position:sticky;top:100px}
+.chat p{white-space:pre-line;overflow-wrap:anywhere;margin-top:14px}.chat #spanish{border-top:1px solid var(--line);padding-top:14px;color:var(--soft)}
+.chat .btn{width:100%;margin-top:22px}.chat .btn+.btn{margin-top:10px}.chat small{display:block;font-size:15px;color:var(--soft);margin-top:16px}
+
+.faq{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.9fr);gap:28px clamp(32px,6vw,90px)}
+.faq details{border-bottom:1px solid var(--line)}.faq details:first-child{border-top:1px solid var(--line)}
+.faq summary{display:flex;justify-content:space-between;gap:20px;padding:18px 0;font-weight:600;font-size:18px}.faq summary::after{content:"+";font:400 24px/1.1 "Albert Sans",sans-serif}.faq [open] summary::after{content:"–"}
+.faq details p{padding:0 40px 22px 0;color:var(--soft);max-width:64ch}
+
+.night{color:#fff;background:#07103c}.night>img{width:100%;height:clamp(260px,42vw,540px);object-fit:cover;object-position:50% 62%}
+.night .in{display:flex;flex-wrap:wrap;gap:30px 60px;align-items:end;justify-content:space-between}.night .band{padding-block:52px 60px}
+.night .btn{background:var(--coral);color:var(--ink)}.night .btn:hover{background:#ffa791}.night .btn.alt{background:none;color:#fff;box-shadow:inset 0 0 0 1.5px #fff}
+.night p{font-size:18px;margin-top:12px}.night .phone{font-size:22px;font-weight:600}.night :focus-visible,footer :focus-visible{outline-color:#fff}
+footer{background:#07103c;color:#d4dcf7;font-size:15px;padding:0 max(5vw,20px) 40px}
+footer .in{border-top:1px solid #ffffff40;padding-top:24px;display:flex;flex-wrap:wrap;gap:12px 36px;justify-content:space-between}
+footer nav{flex-wrap:wrap;gap:4px 24px}footer nav a{padding:5px 0;font-weight:400}
+.credits{flex-basis:100%}.credits summary{display:inline-block;text-decoration:underline;padding:6px 0}.credits p{margin-top:6px}
+
+.top{background:var(--pink);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);min-height:min(600px,76svh)}
+.top .say{align-self:center;padding:48px 4vw 48px var(--side)}.top h1{font-size:clamp(40px,4.6vw,66px)}
+.top p{font-size:20px;margin:18px 0 28px;max-width:38ch}.top>img{width:100%;height:100%;object-fit:cover;max-height:720px}
+.back{display:inline-block;padding:10px 0;margin-bottom:8px;font-weight:500}
+.strip{padding-inline:max(5vw,20px);border-bottom:1px solid var(--line)}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-block:0}.facts div{padding:24px 20px 24px 0}.facts dt{color:var(--soft);font-size:15px}.facts dd{margin:2px 0 0;font-weight:600}
+.trip{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:48px clamp(40px,7vw,110px);align-items:start}
+.trip .intro{font-size:clamp(19px,1.6vw,22px);line-height:1.5}.trip h2{font-size:38px;margin:44px 0 12px}
+.hours{list-style:none;margin:0;padding:0}.hours li{display:grid;grid-template-columns:160px minmax(0,1fr);gap:4px 24px;padding:16px 0;border-top:1px solid var(--line)}.hours b{font-weight:600}
+.know{padding-left:1.1em;margin:0}.know li{margin-top:10px}
+.shots{display:grid;gap:20px}.shots img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:var(--r)}.shots img+img{aspect-ratio:4/3}
+
+.dock{display:none}
+@media(max-width:1120px){.wide-nav{display:none}.menu{display:block}}
+@media(max-width:1000px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.next .card:last-child{display:none}}
+@media(max-width:760px){
+ body{padding-bottom:74px;font-size:16.5px}
+ .mark{font-size:25px}header .btn{display:none}.drop .full{display:none}.drop .code{display:inline}.bar{gap:14px}
+ .hero{display:block;height:auto}
+ .hero .pic img{height:min(118vw,720px)}
+ .hero .say{padding:28px 20px 32px}.hero .say p{margin:14px 0 20px;font-size:18px}.hero .alt{display:none}
+ h1,.top h1{font-size:clamp(36px,10.6vw,48px)}
+ .days,.plan,.faq,.top,.trip{grid-template-columns:minmax(0,1fr)}.days{gap:24px}.chat{position:static}
+ .top>img{height:66vw;order:-1}.top .say{padding:20px 20px 34px}.back{margin-bottom:2px}
+ .facts{grid-template-columns:repeat(2,minmax(0,1fr))}.facts div{padding:15px 14px 15px 0}.hours li{grid-template-columns:minmax(0,1fr)}
+ .dock{display:block;position:fixed;inset:auto 0 0;z-index:15;background:#fff;border-top:1px solid var(--line);padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px))}.dock .btn{width:100%}
+}
+@media(max-width:620px){.cards{grid-template-columns:minmax(0,1fr);gap:38px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+/* Street sign, sized in container units so it is the same on screen and at 24 x 36 in */
+.sign{container-type:inline-size;aspect-ratio:2/3;width:100%;color:var(--ink)}
+.sign>div{height:100%;display:flex;flex-direction:column;justify-content:space-between;padding:8cqw;background:linear-gradient(#5bbcfa,#b9e3fe 62%,#e6f6ff)}
+.sign .name{font:400 17cqw/.92 var(--show)}
+.sign ul{list-style:none;margin:0;padding:0;font:600 6.4cqw/1.42 "Albert Sans",sans-serif}.sign i{font-style:normal;font-weight:400;margin-left:1.5cqw}
+.sign .scan{background:#fff;border-radius:4cqw;padding:5cqw;display:flex;gap:5cqw;align-items:center}.sign svg{width:34cqw;height:34cqw;flex:none;display:block}
+.sign b{display:block;font:400 8cqw/1.1 var(--show)}.sign span{display:block;font-size:3.7cqw;line-height:1.3;margin-top:1.4cqw}.sign .tel{font-weight:600;white-space:nowrap}
+.sign .web{font:600 4.6cqw/1 "Albert Sans",sans-serif;text-align:center}
