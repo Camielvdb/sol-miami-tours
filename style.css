@@ -26,7 +26,7 @@ header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid 
 .mark{font:400 29px/1 var(--show);text-decoration:none;margin-right:auto;padding-block:8px;white-space:nowrap}
 nav{display:flex;gap:clamp(14px,2vw,28px)}nav a{text-decoration:none;font-weight:500;padding:10px 0;white-space:nowrap}nav a:hover{text-decoration:underline}
 header .btn{min-height:44px;padding:8px 20px;font-size:16px}
-.drop{position:relative}.drop summary{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 4px;font-weight:500}.drop svg{width:22px;height:22px}.drop .code{display:none}
+.drop{position:relative}.drop summary{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 4px;font-weight:500}.drop svg{width:22px;height:22px}.drop .code{display:none}.drop .flag{width:24px;height:24px;border-radius:50%;flex:none;box-shadow:0 0 0 1px #0c334026}.lang>div a{display:flex;align-items:center;gap:12px}
 .drop>div{position:absolute;right:0;top:calc(100% + 8px);min-width:190px;background:#fff;border-radius:var(--r);box-shadow:0 10px 34px #0c33402e,0 0 0 1px var(--line);padding:8px;display:grid}
 .drop>div a{padding:11px 14px;border-radius:8px;text-decoration:none;font-weight:500}.drop>div a:hover{background:#0c33400f}.drop>div [aria-current]{background:var(--mint)}
 .menu{display:none}
